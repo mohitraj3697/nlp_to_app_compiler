@@ -167,6 +167,10 @@ function App() {
           </div>
         </div>
       )}
+
+      <footer>
+        by mohit
+      </footer>
     </div>
   )
 }
