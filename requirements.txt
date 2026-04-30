@@ -1,0 +1,13 @@
+langgraph==1.1.2
+langchain==1.2.12
+langchain-core==1.2.19
+langchain-groq==1.1.2
+fastapi==0.135.1
+uvicorn==0.42.0
+pydantic==2.12.5
+python-dotenv==1.2.2
+groq==0.37.1
+httpx==0.28.1
+anyio==4.12.1
+starlette==0.52.1
+typing-extensions==4.15.0
